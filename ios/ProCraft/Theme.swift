@@ -29,7 +29,7 @@ final class Look {
 
     /// How big `part` shows next to the rest of the interface.
     func scale(_ part: InterfacePart) -> CGFloat {
-        partScales[part] ?? 0,72
+        partScales[part] ?? 0.72
     }
 }
 
