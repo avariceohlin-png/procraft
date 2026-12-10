@@ -19,9 +19,9 @@ env:
 
 jobs:
   ipa:
-    name: iPadOS (unsigned IPA)
+    name: unsigned IPA
     if: ${{ !github.event.repository.private }}
-    runs-on: macos-14
+    runs-on: macos-latest
     env:
       DIST: ${{ github.workspace }}/dist
     steps:
