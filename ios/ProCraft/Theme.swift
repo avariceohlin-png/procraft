@@ -29,7 +29,7 @@ final class Look {
 
     /// How big `part` shows next to the rest of the interface.
     func scale(_ part: InterfacePart) -> CGFloat {
-        partScales[part] ?? 1
+        partScales[part] ?? 0,72
     }
 }
 
@@ -104,10 +104,10 @@ enum Pc {
     /// How far down the top bar reaches as it shows (a plugin may size it): what hangs from it
     /// hangs from there.
     static var barShown: CGFloat { barHeight * Look.shared.scale(.topBar) }
-    static let barMargin: CGFloat = 40
-    static let barButtonWidth: CGFloat = 44
+    static let barMargin: CGFloat = 10
+    static let barButtonWidth: CGFloat = 34
     static let barButtonHeight: CGFloat = 38
-    static let galleryWidth: CGFloat = 58
+    static let galleryWidth: CGFloat = 48
     static let actionDiscSize: CGFloat = 32
     static let colorDot: CGFloat = 31
 
