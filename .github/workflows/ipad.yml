@@ -21,7 +21,7 @@ jobs:
   ipa:
     name: unsigned IPA
     if: ${{ !github.event.repository.private }}
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     env:
       DIST: ${{ github.workspace }}/dist
     steps:
